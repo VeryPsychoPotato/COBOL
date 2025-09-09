@@ -8,7 +8,6 @@
       */*1 Task description:                                        */*1
       */*1         Confluence -> Cobol tasks MF5                    1*/
       */*1                                                          1*/
-      */*1 Programmer    : BF 9798 Kernius Vildziunas               1*/
       */*1 First version : 01082022                                 1*/
       */*1                                                          1*/
       */*1----------------------------------------------------------1*/
@@ -22,7 +21,6 @@
       */*2                                                          2*/
       */*2 Date:     Programmer (E-nr, name):            Change-no: 2*/
       */*2                                                          2*/
-      */*2 01082022  BF9798      Kernius Vildziunas        0000000  2*/
       */*2           New program                                    2*/
       */*2----------------------------------------------------------2*/
 
