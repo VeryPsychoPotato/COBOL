@@ -8,7 +8,6 @@
       */*1 Task description:                                        1*/
       */*1         Confluence -> Cobol tasks MF5                    1*/
       */*1                                                          1*/
-      */*1 Programmer    : BF 9798 Kernius Vildziunas               1*/
       */*1 First version : 05082022                                 1*/
       */*1                                                          1*/
       */*1----------------------------------------------------------1*/
