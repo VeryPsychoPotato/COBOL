@@ -5,7 +5,6 @@
       */*1 Program-id    : KVTEST1                                  1*/
       */*1 Program-title : Input/Output                             1*/
       */*1                                                          1*/
-      */*1 Programmer    : BF 9798 Kernius Vildziunas               1*/
       */*1 First version : 1                                        1*/
       */*1                                                          1*/
       */*1----------------------------------------------------------1*/
